@@ -1,6 +1,6 @@
-# {{APP_NAME}}
+# hello-lab
 
-{{DESCRIPTION}}
+Test project for the lab agent workflow.
 
 Created from **beton-dysk/nas-app-template**: a static Nginx site wired into the homelab conventions.
 - Traefik + TSDProxy labels, with names scoped by `${APP_NAME}`.
